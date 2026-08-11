@@ -1,0 +1,8 @@
+# Build artifacts
+*.o
+*.exe
+*.out
+window_join
+akari
+helicopters
+helicopters_bigstack
